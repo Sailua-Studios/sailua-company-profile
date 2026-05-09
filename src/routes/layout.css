@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-sans: 'Inter', sans-serif;
+	--color-page-bg: #F7F7F7;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background-color: var(--color-page-bg);
+	background-image: linear-gradient(rgba(247, 247, 247, .5), rgba(247, 247, 247, .5)), url('/images/bg-pattern.png');
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-size: cover;
+	background-attachment: scroll;
+	font-family: var(--font-sans);
+}

@@ -1,0 +1,33 @@
+<svg width="259" height="259" viewBox="0 0 259 259" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_4)">
+<g filter="url(#filter0_n_1_4)">
+<rect width="259" height="259" fill="url(#paint0_linear_1_4)"/>
+</g>
+<path d="M169.813 47.0091C173.374 44.9318 177.929 46.1645 179.985 49.7625L198.602 82.3356C200.658 85.9335 199.438 90.5342 195.876 92.6115L140.025 125.186C139.047 125.756 138.055 126.284 137.055 126.776C155.405 124.358 174.237 133.03 184.066 150.228C185.424 152.604 184.618 155.642 182.266 157.014L89.7884 210.949C86.2268 213.027 81.6723 211.793 79.6159 208.195L60.9989 175.622C58.9426 172.024 60.1628 167.424 63.7246 165.346L119.576 132.772C120.553 132.202 121.543 131.672 122.543 131.181C104.194 133.597 85.3637 124.927 75.5348 107.73C74.1768 105.354 74.9821 102.315 77.3339 100.944L169.813 47.0091Z" fill="#F7F7F7"/>
+</g>
+<defs>
+<filter id="filter0_n_1_4" x="0" y="0" width="259" height="259" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="3.3333332538604736 3.3333332538604736" stitchTiles="stitch" numOctaves="3" result="noise" seed="645" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(255, 255, 255, 0.1)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_1_4">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_1_4" x1="0" y1="0" x2="259" y2="259" gradientUnits="userSpaceOnUse">
+<stop stop-color="#024BCB"/>
+<stop offset="1" stop-color="#0241B1"/>
+</linearGradient>
+<clipPath id="clip0_1_4">
+<rect width="259" height="259" fill="white"/>
+</clipPath>
+</defs>
+</svg>

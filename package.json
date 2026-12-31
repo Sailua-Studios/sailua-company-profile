@@ -1,21 +1,18 @@
 {
-	"name": "sailua-company-profile",
-	"private": true,
-	"version": "0.0.1",
-	"type": "module",
-	"scripts": {
-		"dev": "vite dev",
-		"build": "vite build",
-		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo ''"
-	},
-	"devDependencies": {
-		"@sveltejs/adapter-auto": "^7.0.1",
-		"@sveltejs/kit": "^2.57.0",
-		"@sveltejs/vite-plugin-svelte": "^7.0.0",
-		"@tailwindcss/vite": "^4.2.2",
-		"svelte": "^5.55.2",
-		"tailwindcss": "^4.2.2",
-		"vite": "^8.0.7"
-	}
+  "name": "sailua-studios",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node site/generate.js",
+    "dev": "npm run generate && vite",
+    "build": "npm run generate && vite build",
+    "preview": "vite preview",
+    "phone": "npm run build && vite preview --host 0.0.0.0 --port 4173 --strictPort",
+    "test": "npm run build && node site/check.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "vite": "8.3.8"
+  }
 }

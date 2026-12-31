@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal — Sailua Studios</title>
+  <meta name="description" content="Practical articles about software decisions, design research and multimedia production from Sailua Studios.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.sailuastudios.com/journal/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sailua Studios">
+  <meta property="og:title" content="Journal — Sailua Studios">
+  <meta property="og:url" content="https://www.sailuastudios.com/journal/">
+  <meta property="og:description" content="Practical articles about software decisions, design research and multimedia production from Sailua Studios.">
+  <meta property="og:image" content="https://www.sailuastudios.com/assets/brand/sailua.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sailua Studios — Software Development and Multimedia">
+  <meta name="twitter:image:alt" content="Sailua Studios — Software Development and Multimedia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Journal — Sailua Studios">
+  <meta name="twitter:description" content="Practical articles about software decisions, design research and multimedia production from Sailua Studios.">
+  <meta name="twitter:image" content="https://www.sailuastudios.com/assets/brand/sailua.png">
+  
+  <link rel="icon" href="/assets/brand/logo.svg">
+  <link rel="preload" href="/assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <script>
+    try {
+      const point = JSON.parse(sessionStorage.getItem('sailua:wave'))
+      sessionStorage.removeItem('sailua:wave')
+      if (point && point.url === location.href && Date.now() - point.time < 10000) {
+        document.documentElement.dataset.wave = JSON.stringify(point)
+      }
+    } catch {}
+  </script>
+  <script type="module" src="/src/scripts/main.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="wrap flex items-center justify-between">
+  <a class="brand" href="/" aria-label="Sailua Studios home"><img src="/assets/brand/logo.svg" width="24" height="24" alt="">Sailua Studios</a>
+  <button type="button" hidden id="menu" aria-expanded="false" aria-controls="primary">Menu <span></span></button>
+  <nav id="primary" aria-label="Main"><a href="/#work" >Work</a><a href="/#services" >Expertise</a><a href="/#project-index" >Project index</a><a href="/journal/" aria-current="page">Journal</a><a href="/#about" >About</a>
+  <a href="/start-a-project/" class="pill">Start a Project <svg aria-hidden="true" class="sticker" viewBox="0 0 48 48" fill="currentColor"><circle cx="24" cy="24" r="24" fill="#b6e861"/>
+    <g transform="rotate(-12 24 24)">
+      <path d="M24 24Q25 35 34 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M24 24C3 23 6 12 13 13C12 6 23 3 24 24Z
+        M24 24C25 3 36 6 35 13C42 12 45 23 24 24Z
+        M24 24C45 25 42 36 35 35C36 42 25 45 24 24Z
+        M24 24C23 45 12 42 13 35C6 36 3 25 24 24Z"/>
+    </g></svg></a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+  
+  <section class="wrap block-section journal" data-filter="articles">
+  <header class="journal-head">
+    <h1>Journal<span>.</span></h1>
+    <search hidden>
+      <label class="sr-only" for="journal-query">Search articles</label>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+      <input type="search" id="journal-query" placeholder="Search articles" autocomplete="off">
+    </search>
+  </header>
+  
+  <div hidden class="filters" role="group" aria-label="Filter articles"><button type="button" value="" aria-pressed="true">All</button><button type="button" value="Software & Engineering" aria-pressed="false">Software & Engineering</button><button type="button" value="Design & Multimedia" aria-pressed="false">Design & Multimedia</button><button type="button" value="Case Studies" aria-pressed="false">Case Studies</button><button type="button" value="Research & Insights" aria-pressed="false">Research & Insights</button><button type="button" value="Behind the Decisions" aria-pressed="false">Behind the Decisions</button><span role="status" class="sr-only"></span></div>
+  <div class="reading"><article data-category="Software & Engineering" data-terms="name the interruption works offline sounds like one requirement picture someone looking at a route on train before hike they reach tunnel close browser and reopen it few minutes later should see last every in region or just of walk saved each answer changes what app has to download how much control user needs write down beginning end that short story makes better starting point for an estimate than list technologies separate reading from writing copy can display its date note added second decision if edits same laptop their phone reconnects which version survive shared field report losing paragraph is expensive safer first design might keep two drafts review personal preference sorting by distance keeping choice may be enough agree rule kind change describe promise you test trek concept useful would walker open deliberately profile after closing without connection screen say when was request another explain why unavailable tested investing search map tiles account syncing also exposes important case does time visitor disappears finishes bring example brief choose record real product mark fields read long stay out add happen device signs then run through scenario with people who handle support ask need tell difference between draft completed submission often gives wording status indicator">
+  <a class="entry" href="/journal/offline/">
+    <div class="article-cover"><img src="/assets/projects/trek-1536.webp" srcset="/assets/projects/trek-720.webp 720w, /assets/projects/trek-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 54vw" width="1536" height="1024" alt="" loading="lazy"></div>
+    <div><h2>What should your app do offline?</h2><span class="category">Software & Engineering</span></div>
+    <div><p>Walk through a lost connection before choosing what to save on a device and when to sync it.</p><small>2 min read &middot; <time datetime="2026-12-16">16 Dec 2026</time></small></div>
+  </a>
+</article><article data-category="Design & Multimedia" data-terms="start with the hardest frame imagine a wide interview subject sits at right workshop fills left and product rests between them it looks composed on presentation screen vertical crop can keep speaker or in view but keeping both may require different shot before filming draw portrait square boundaries over camera test watch entire action an object begin shared area disappear as soon someone lifts give each version job write one line purpose for film post cut longer piece might introduce maker their process shortest need only moment changes shape if opens same establishing end interesting part build rough sequence duration using names paper count how many distinct ideas must take plan around captions place representative two caption long name final title image add controls that appear intended player check whether demonstration is still visible smallest expected viewing size short insert of often solves problems gives editor clean to shorten sentence leaves room when s hands would otherwise sit under text approve set together review three cuts side by while pickup possible listen once then muted ask colleague say what does they remember seeing handoff agree file list destination aspect ratio language treatment make separate entry master another will translate small lets everyone see needs approval">
+  <a class="entry" href="/journal/cutdowns/">
+    <div class="article-cover"><img src="/assets/projects/pace-1536.webp" srcset="/assets/projects/pace-720.webp 720w, /assets/projects/pace-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 54vw" width="1536" height="1024" alt="" loading="lazy"></div>
+    <div><h2>One film, three screen sizes</h2><span class="category">Design & Multimedia</span></div>
+    <div><p>How to plan framing, captions and shorter edits before the first shot is recorded.</p><small>2 min read &middot; <time datetime="2026-12-16">16 Dec 2026</time></small></div>
+  </a>
+</article><article data-category="Case Studies" data-terms="one change two labels split began with a narrow question could someone switch graphic from sprint to relay without having edit any text during live programme we built small independent browser experiment using invented events find out in an early sketch the distance and race stage were separate fields that arrangement made it easy imagine mistake new appear under previous event s even if only for time took make next selection design choice before put pieces of single preset operator picks preview reads both values order buttons stays fixed when changes try 100 m option then mixed second occupies much more horizontal space testing pair gave us upper bound title size 400 exercises line below longer name keep honest prototype immediately is useful while comparing treatments because there no screen check also hides important distinction between previewing putting on air production tool would queued current output side by deliberate action promote acknowledgement system confirm which actually visible rehearsal worth running give producer short halfway through skip item announce late watch where they look confirmation whether can return state tell about controls than another pass type currently demonstrates local responsive typography still needs real device source data">
+  <a class="entry" href="/journal/broadcast/">
+    <div class="article-cover"><img src="/assets/projects/split-1536.webp" srcset="/assets/projects/split-720.webp 720w, /assets/projects/split-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 54vw" width="1536" height="1024" alt="" loading="lazy"></div>
+    <div><h2>Designing for the person behind the broadcast</h2><span class="category">Case Studies</span></div>
+    <div><p>Inside Split, an independent experiment in changing race titles under time pressure.</p><small>2 min read &middot; <time datetime="2026-12-16">16 Dec 2026</time></small></div>
+  </a>
+</article><article data-category="Research & Insights" data-terms="bring the awkward example a typical record tells designer what screen usually contains unusual one shows where decisions happen think of an order that was partially refunded booking moved twice or route changes halfway through trip remove personal information and copy walk moment when normal process stopped working name person who made exception they needed to see first show work around system if someone copies reference number into chat thread at end every task is part workflow replacement product has account for waiting on other short recording draw handoff sheet paper include time ten second interaction followed by day raises different design question from form takes hour complete find last decision reversed reversal exposes difference between editing value undoing action changing date might also require notifying customer releasing slot invalidating receipt ask which those steps can automatically review them team may decide make change reversible few minutes delay notification until approval right answer depends bears cost mistake turn evidence small test choose write down should be true once finished give prototype handles real let explain expect before clicking final control their expectation proposed behaviour differ you now have concrete resolve with people involved starting point next scenario engineering reuse in testing">
+  <a class="entry" href="/journal/evidence/">
+    <div class="article-cover"><img src="/assets/projects/trek-1536.webp" srcset="/assets/projects/trek-720.webp 720w, /assets/projects/trek-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 54vw" width="1536" height="1024" alt="" loading="lazy"></div>
+    <div><h2>What to bring to a product discovery session</h2><span class="category">Research & Insights</span></div>
+    <div><p>Three pieces of evidence that make an early product discussion more specific.</p><small>2 min read &middot; <time datetime="2026-12-16">16 Dec 2026</time></small></div>
+  </a>
+</article><article data-category="Behind the Decisions" data-terms="freeze the last frame take a title sequence and pause it at point where becomes fully readable imagine as small thumbnail in list can you identify event edition detail that makes this item different from its neighbours if answer depends on watching opening again try rearranging type before adjusting animation still is quick way to separate hierarchy problem timing decide what movement explains motion show two views belong same object diagram set of parts hold them apart for inspection return their assembled positions page stills would need another device correspondence also mood pace concept short run orange bars leads into sprinter s portrait establish rhythm final carries name keeping these jobs possible shorten without losing message an inconvenient viewing condition watch with sound muted join halfway through smallest screen delivery viewer needs read date ask someone unfamiliar write down after one interface performing action several times row transition helps explain first visit slow repeated task give people reach state directly when they prefer less commission alongside specify poster image information must contain brief whether own crop especially will sit beside other titles do whole job channel use there save moving version placement has time see relationship or feel designed">
+  <a class="entry" href="/journal/motion/">
+    <div class="article-cover"><img src="/assets/projects/pace-1536.webp" srcset="/assets/projects/pace-720.webp 720w, /assets/projects/pace-1536.webp 1536w" sizes="(max-width: 760px) 100vw, 54vw" width="1536" height="1024" alt="" loading="lazy"></div>
+    <div><h2>When a still frame works better</h2><span class="category">Behind the Decisions</span></div>
+    <div><p>A simple test for deciding which parts of a visual identity should move.</p><small>2 min read &middot; <time datetime="2026-12-16">16 Dec 2026</time></small></div>
+  </a>
+</article></div>
+  <div class="journal-empty" hidden>No matching articles. <button type="button">Clear search and filters</button></div>
+  
+</section>
+</main>
+<footer>
+  <canvas class="pixel-edge" aria-hidden="true"></canvas>
+  <div class="footer-content">
+    
+    <div class="directory">
+      <div class="footer-links">
+        <div class="footer-studio">
+          <div>
+            <small>Sailua Studios © 2026</small>
+            <p>Independent software and multimedia studio working worldwide.</p>
+          </div>
+          <a href="/" aria-label="Sailua Studios home"><img src="/assets/brand/logo-transparent.svg" width="259" height="259" alt=""></a>
+        </div>
+        <nav class="footer-column" aria-label="Navigation">
+  <h2>Navigation</h2>
+  <a class="footer-link" href="/#work">Work<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/#about">About<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/start-a-project/">Project Inquiry<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</nav>
+        <nav class="footer-column" aria-label="Explore">
+  <h2>Explore</h2>
+  <a class="footer-link" href="/#services">Expertise<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/#project-index">Project index<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/journal/">Journal<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</nav>
+        <div class="footer-contact">
+          <div>Contact us<br><a class="inline" href="mailto:hello@sailuastudios.com">hello@sailuastudios.com</a></div>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/sailuastudios/" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.6" cy="6.6" r="1.25"/></svg></a><a href="https://www.youtube.com/@sailuastudios" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 4.5c-4.1 0-7 .2-8.4.6C1.5 5.7 1 7.5 1 12s.5 6.3 2.6 6.9c1.4.4 4.3.6 8.4.6s7-.2 8.4-.6C22.5 18.3 23 16.5 23 12s-.5-6.3-2.6-6.9c-1.4-.4-4.3-.6-8.4-.6ZM10 8.4l6.1 3.6-6.1 3.6Z"/></svg></a><a href="https://x.com/sailuastudios" aria-label="X"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2 2h6.1l5.2 7.1L19.5 2h2.2l-7.4 8.5L22.6 22h-6.1l-5.7-7.8L4 22H1.8l8-9.2L2 2Zm3.2 1.6 12.1 16.8h2.1L7.3 3.6Z"/></svg></a>
+          </div>
+          <a href="/legal/privacy/">Privacy Policy</a>
+          <a class="footer-top" href="#top">Back to top<svg class="arrow up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <a class="footer-name" href="/" aria-label="Sailua Studios home">
+        <svg viewBox="0 0 1400 230" aria-hidden="true" fill="currentColor">
+          <text x="6" y="194" textLength="1374" lengthAdjust="spacingAndGlyphs">Sailua Studios</text>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

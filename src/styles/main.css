@@ -1,0 +1,35 @@
+@import 'tailwindcss' source(none);
+@source "../../site";
+@import './base.css';
+@import './components.css';
+@import './pages.css';
+@import './motion.css';
+
+/* Full screens for standalone sections. Prose remains in the normal reading flow. */
+main > section,
+main > .dispatches {
+  min-height: 100vh;
+  min-height: 100dvh;
+  align-content: center;
+  padding-block: var(--mast-height) clamp(36px, 6svh, 86px);
+}
+.home main > .hero {
+  padding-block: var(--mast-height);
+}
+/* Keep the particle canvases stable as the phone's address bar slides away. */
+@media (pointer: coarse) {
+  .home main > :is(.hero, .service-scene) {
+    min-height: 100svh;
+  }
+}
+main > #log {
+  border: 0;
+  margin-bottom: 0;
+}
+main > #log .entry {
+  border: 1px solid #878789;
+}
+body:not(.home) main > .work,
+body:not(.home) main > .studio {
+  padding-block: var(--mast-height) 6svh;
+}

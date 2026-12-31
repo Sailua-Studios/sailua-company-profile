@@ -1,0 +1,171 @@
+@media (forced-colors: none) {
+  html.overlay-scroll { scrollbar-width: none }
+  html.overlay-scroll::-webkit-scrollbar { display: none }
+  .scroll-rail {
+    position: fixed;
+    inset: 12px 0 12px auto;
+    width: 18px;
+    z-index: 15;
+    touch-action: none;
+    user-select: none;
+    cursor: pointer;
+  }
+  .scroll-rail span {
+    display: block;
+    margin-inline: auto;
+    width: 5px;
+    cursor: grab;
+    background: linear-gradient(to bottom, var(--color-accent) var(--edge), white var(--edge));
+    transition: width .18s;
+  }
+  .scroll-rail:hover span { width: 8px }
+  .scroll-rail:active span { cursor: grabbing }
+}
+@media (pointer: coarse) {
+  .scroll-rail { pointer-events: none; width: 10px }
+  .scroll-rail span { width: 3px }
+}
+@media (forced-colors: active), print {
+  .scroll-rail { display: none }
+}
+@media screen and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .waiting-for-wave:not(:focus-within) { opacity: 0 }
+  html[data-wave] { scroll-behavior: auto }
+  html[data-wave]::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    pointer-events: none;
+    background: var(--color-accent);
+    animation: release-cover 0s 2s forwards;
+  }
+}
+@keyframes release-cover { to { visibility: hidden } }
+.page-wipe {
+  position: fixed;
+  will-change: transform;
+  inset: 0;
+  z-index: 101;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+@media screen {
+  .journal-article.scroll-return .footer-content { display: none }
+  .journal-article.scroll-return .pixel-edge { height: 90svh }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .dither { display: none }
+}
+button.signed-word {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  vertical-align: baseline;
+}
+.word-slot {
+  display: inline-block;
+  position: relative;
+  overflow: clip;
+  vertical-align: bottom;
+  padding-inline: 0.05em;
+  margin-inline: -0.05em;
+  background: #f5f5f5;
+}
+.word-slot > span {
+  display: block;
+}
+.word-slot > [aria-hidden] {
+  position: absolute;
+  left: 0.05em;
+  top: 0;
+}
+button.signed-word:is(:hover, :focus-visible) .word-slot {
+  background: #ededed;
+}
+.project, .service-panel, .reading article, #log .entry, .studio-collection { position: relative }
+.dither {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+/* Solid blocks follow the measured text width of each line. */
+:where(h1,h2,h3,h4,h5,h6) {
+  position: relative;
+}
+.heading-block {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+  background: white;
+  animation: uncover-line 780ms cubic-bezier(.76,0,.24,1) both;
+}
+.heading-block::before {
+  content: '';
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+  animation: cover-line 780ms cubic-bezier(.76,0,.24,1) both;
+  animation-delay: inherit;
+}
+footer .heading-block {background:var(--color-accent)}
+footer .heading-block::before {background:white}
+@keyframes cover-line {
+  from { transform: translateX(-101%) }
+  44%,100% { transform: translateX(0) }
+}
+@keyframes uncover-line {
+  0%,50% { clip-path: inset(0) }
+  100% { clip-path: inset(0 0 0 100%) }
+}
+:is(h1,h2,h3,h4,h5,h6):focus-within > .heading-block { visibility:hidden }
+@media print, (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .heading-block { display:none }
+}
+
+.home main > section,
+.home .dispatches {
+  scroll-margin-top: calc(-1 * var(--mast-height));
+}
+
+@keyframes sticker-pop {
+  0% { scale: 0; rotate: -18deg }
+  58% { scale: 1.16; rotate: 6deg }
+  82% { scale: .96; rotate: -2deg }
+  100% { scale: 1; rotate: 0deg }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sticker.pop-in {
+    transform-origin: center;
+    animation: sticker-pop 460ms ease-out var(--pop-delay) backwards;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  #primary .pill .sticker {
+    transition: transform .35s ease;
+  }
+  #primary .pill:is(:hover,:focus-visible) .sticker {
+    transform: rotate(45deg) scale(1.1);
+  }
+
+  button.signed-word .sticker {
+    transition: transform 0.24s ease;
+  }
+  button.signed-word:hover .sticker {
+    transform: rotate(-9deg) scale(1.08);
+  }
+}
+@media (forced-colors: active) {
+  html {
+    scrollbar-color: auto;
+  }
+}

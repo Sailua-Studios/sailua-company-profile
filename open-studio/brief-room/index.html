@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Brief Room — Sailua Studios</title>
+  <meta name="description" content="How a static inquiry form can turn project requirements into a usable draft without sending files or storing personal data.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.sailuastudios.com/open-studio/brief-room/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sailua Studios">
+  <meta property="og:title" content="The Brief Room — Sailua Studios">
+  <meta property="og:url" content="https://www.sailuastudios.com/open-studio/brief-room/">
+  <meta property="og:description" content="How a static inquiry form can turn project requirements into a usable draft without sending files or storing personal data.">
+  <meta property="og:image" content="https://www.sailuastudios.com/assets/brand/sailua.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sailua Studios — Software Development and Multimedia">
+  <meta name="twitter:image:alt" content="Sailua Studios — Software Development and Multimedia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Brief Room — Sailua Studios">
+  <meta name="twitter:description" content="How a static inquiry form can turn project requirements into a usable draft without sending files or storing personal data.">
+  <meta name="twitter:image" content="https://www.sailuastudios.com/assets/brand/sailua.png">
+  
+  <link rel="icon" href="/assets/brand/logo.svg">
+  <link rel="preload" href="/assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <script>
+    try {
+      const point = JSON.parse(sessionStorage.getItem('sailua:wave'))
+      sessionStorage.removeItem('sailua:wave')
+      if (point && point.url === location.href && Date.now() - point.time < 10000) {
+        document.documentElement.dataset.wave = JSON.stringify(point)
+      }
+    } catch {}
+  </script>
+  <script type="module" src="/src/scripts/main.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast"><div class="wrap flex items-center justify-between">
+  <a class="brand" href="/" aria-label="Sailua Studios home"><img src="/assets/brand/logo.svg" width="24" height="24" alt="">Sailua Studios</a>
+  <button type="button" hidden id="menu" aria-expanded="false" aria-controls="primary">Menu <span></span></button>
+  <nav id="primary" aria-label="Main"><a href="/#work" >Work</a><a href="/#services" >Expertise</a><a href="/#project-index" aria-current="true">Project index</a><a href="/journal/" >Journal</a><a href="/#about" >About</a>
+  <a href="/start-a-project/" class="pill">Start a Project <svg aria-hidden="true" class="sticker" viewBox="0 0 48 48" fill="currentColor"><circle cx="24" cy="24" r="24" fill="#b6e861"/>
+    <g transform="rotate(-12 24 24)">
+      <path d="M24 24Q25 35 34 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M24 24C3 23 6 12 13 13C12 6 23 3 24 24Z
+        M24 24C25 3 36 6 35 13C42 12 45 23 24 24Z
+        M24 24C45 25 42 36 35 35C36 42 25 45 24 24Z
+        M24 24C23 45 12 42 13 35C6 36 3 25 24 24Z"/>
+    </g></svg></a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+  <nav aria-label="Breadcrumb" class="crumbs mono"><a href="/">Home</a><a href="/open-studio/">Project index</a><span aria-current="page">The Brief Room</span></nav>
+  <header class="wrap page-head">
+  <p class="label">Independent prototype</p><h1>The Brief Room</h1><p class="lead">We explore real project requirements independently. Each study names its source and separates the prototype from any client work.</p>
+</header><div class="wrap prose">
+  <section><h2>01 / A brief without a server</h2><div><p>Source · Sailua Studios website redesign brief, section 7, Project Inquiry. This is an internal exploration based on the requirements for this site. There is no external commissioning organization.</p></div></section>
+  <section><h2>Original requirement</h2><div><p>Collect a project category, services, budget and timeline. Check entries in the browser, allow for an existing RFP and provide a way to contact the studio before a submission service exists.</p></div></section>
+  <section><h2>The problem</h2><div><p>A submit button suggests delivery. A file chooser makes the same promise about an attachment. Without a server, a visitor could walk away believing the studio has received a valuable document.</p></div></section>
+  <section><h2>Proposed solution</h2><div><p>Separate drafting from sending. Show a direct email link at the start. Turn the completed form into editable source fields and a plain-text review. Name the file as a reminder and leave the attachment to the sender.</p></div></section>
+  <section><h2>Try the prototype</h2><div><p>Select a service and enter a sample timeline. Review the brief, change the timeline and review it again. The draft should reflect the new date without making a network request. <a class="text-link" href="/start-a-project/?path=brief">Open the brief builder<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></p></div></section>
+  <section><h2>What remains</h2><div><p>The prototype checks completeness and prepares text locally. A future submission service would need its own validation, file handling, retention rules and delivery confirmation.</p></div></section>
+</div><section class="wrap block-section two" data-nosnippet>
+    <div><h2>Related work and reading<span class="period">.</span></h2></div>
+    <div class="choices"><a href="/expertise/software-development/ui-ux-design/" class="choice"><span><small class="mono">Expertise</small>UI/UX Design</span><svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/expertise/software-development/web-applications/" class="choice"><span><small class="mono">Expertise</small>Web Application Development</span><svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/journal/evidence/" class="choice"><span><small class="mono">Journal</small>What to bring to a product discovery session</span><svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    <a class="pill" href="/start-a-project/">Start a project<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+  </section>
+</main>
+<footer>
+  <canvas class="pixel-edge" aria-hidden="true"></canvas>
+  <div class="footer-content">
+    
+    <div class="directory">
+      <div class="footer-links">
+        <div class="footer-studio">
+          <div>
+            <small>Sailua Studios © 2026</small>
+            <p>Independent software and multimedia studio working worldwide.</p>
+          </div>
+          <a href="/" aria-label="Sailua Studios home"><img src="/assets/brand/logo-transparent.svg" width="259" height="259" alt=""></a>
+        </div>
+        <nav class="footer-column" aria-label="Navigation">
+  <h2>Navigation</h2>
+  <a class="footer-link" href="/#work">Work<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/#about">About<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/start-a-project/">Project Inquiry<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</nav>
+        <nav class="footer-column" aria-label="Explore">
+  <h2>Explore</h2>
+  <a class="footer-link" href="/#services">Expertise<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/#project-index">Project index<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="footer-link" href="/journal/">Journal<svg class="arrow out" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</nav>
+        <div class="footer-contact">
+          <div>Contact us<br><a class="inline" href="mailto:hello@sailuastudios.com">hello@sailuastudios.com</a></div>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/sailuastudios/" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.6" cy="6.6" r="1.25"/></svg></a><a href="https://www.youtube.com/@sailuastudios" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 4.5c-4.1 0-7 .2-8.4.6C1.5 5.7 1 7.5 1 12s.5 6.3 2.6 6.9c1.4.4 4.3.6 8.4.6s7-.2 8.4-.6C22.5 18.3 23 16.5 23 12s-.5-6.3-2.6-6.9c-1.4-.4-4.3-.6-8.4-.6ZM10 8.4l6.1 3.6-6.1 3.6Z"/></svg></a><a href="https://x.com/sailuastudios" aria-label="X"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2 2h6.1l5.2 7.1L19.5 2h2.2l-7.4 8.5L22.6 22h-6.1l-5.7-7.8L4 22H1.8l8-9.2L2 2Zm3.2 1.6 12.1 16.8h2.1L7.3 3.6Z"/></svg></a>
+          </div>
+          <a href="/legal/privacy/">Privacy Policy</a>
+          <a class="footer-top" href="#top">Back to top<svg class="arrow up" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+      <a class="footer-name" href="/" aria-label="Sailua Studios home">
+        <svg viewBox="0 0 1400 230" aria-hidden="true" fill="currentColor">
+          <text x="6" y="194" textLength="1374" lengthAdjust="spacingAndGlyphs">Sailua Studios</text>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
